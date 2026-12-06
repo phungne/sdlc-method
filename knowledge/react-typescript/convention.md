@@ -72,7 +72,19 @@ Login/
 ## Types and DTOs
 
 - Use the wrappers in `domain/types/base.d.ts` for DTO types and interfaces in place of raw legacy primitives.
+- Reuse the base type variant with the same presence contract. A required
+  field stays required, and a nullable field keeps `null` as its only missing
+  value unless its existing contract also accepts `undefined`.
 - Always use optional DTO properties (`prop?: TType`) to represent data that may be missing or empty.
+- At an integration boundary, declare an omittable numeric property as
+  `amount?: BASE.TNumber` when the provider can omit it or send `null`.
+  Treat an unvalidated response body as `unknown` and test whole-body `null`
+  independently from missing or null properties. Validate required fields
+  before constructing domain models. Normalize optional metadata only when
+  the integration treats missing and null values alike.
+- Validate the response body before reporting mutation success when the API
+  contract requires a confirmation field. Endpoints that contractually return
+  no content may accept an empty response.
 - Extend or compose shared base types or interfaces wherever possible to keep null and undefined handling consistent.
 - Avoid type assertions, casts, `any`, and `unknown`. Use a parser, schema, or type guard with an explicit return type before passing unvalidated data into application or presentation code.
 
@@ -89,6 +101,14 @@ interface IUserDTO extends IBaseDTO {
 
 ## State and constants
 
+- Keep JSX conditionals to one decision. Use named values and explicit branches
+  or guard clauses when rendering has several outcomes. Preserve branch order,
+  especially when existing data stays visible during a refresh.
+- Wrap every control-flow body in braces. Pass named functions to JSX render
+  props and keep their implementations outside the enclosing JSX expression.
+- Reject nested ternaries in authored React and TypeScript source with ESLint
+  `no-nested-ternary: 'error'`. Use a single ternary for a clear two-way value
+  selection. See the [shared ESLint rule and adoption instructions](frontend-conventions-gate.md#readability-rule).
 - Prefer a single state object with consistent transitions when a feature has several related state values.
 - Group state by responsibility and keep unrelated state separate.
 - Use a reducer for complex transitions or mutually exclusive states.
@@ -97,6 +117,14 @@ interface IUserDTO extends IBaseDTO {
 
 ## Imports and code placement
 
+- Place static imports at the top of the module, after any required directives.
+- When using TanStack React Query, restrict direct package imports to
+  `application/usecases`. UI consumes hooks named for the use case, which
+  own the query or mutation setup. Keep client and provider setup at the
+  composition and test entry points.
+- Reuse presentation formatting utilities when multiple cells share a missing
+  value policy. Use the shared `BASE.TNumber` for nullable numeric input.
+  Compute the business value before calling a generic formatter.
 - Export only symbols used outside the module. Use `import type` for type-only imports if supported. Avoid circular dependencies and overly broad barrel files.
 - Place shared domain error helpers in `domain/utils`.
 - Limit presentation imports to application contracts, domain types, and shared components. Access services, adapters, and third-party libraries through the appropriate wrapper or contract.
@@ -113,6 +141,13 @@ interface IUserDTO extends IBaseDTO {
   exception.
 
 ## Project-enforced frontend toolchain
+
+For Game Topup, read the complete current
+[ESLint flat config](../../projects/game-topup/frontend/eslint.config.js),
+[Prettier config](../../projects/game-topup/frontend/.prettierrc.json) and
+[ignore rules](../../projects/game-topup/frontend/.prettierignore), and
+[TypeScript config](../../projects/game-topup/frontend/tsconfig.json).
+These files define the effective rules and overrides for that project.
 
 Project scripts are the source of truth. Pin direct dependency versions, keep one
 pnpm lockfile, and run committed Prettier, ESLint, TypeScript and Vite

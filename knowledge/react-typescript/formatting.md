@@ -15,6 +15,7 @@ If rules differ, follow committed project configuration and scripts first, then 
 
 ## JavaScript, TypeScript, and React
 
+- For Game Topup, apply the committed [Prettier configuration](../../projects/game-topup/frontend/.prettierrc.json) and [ignore rules](../../projects/game-topup/frontend/.prettierignore).
 - Use the project's formatter, typically Prettier or Biome. If absent, agree on scope and script or CI integration before adding one.
 - Use the formatter for style and the linter for errors, bug patterns, and conventions beyond formatting. Avoid conflicting lint rules that only enforce formatting.
 - Sort imports using the configured project tool. Otherwise, follow existing grouping and avoid bulk reordering in unrelated changes.

@@ -17,11 +17,13 @@ React and TypeScript frontends use a micro-frontend architecture in a Turborepo 
 | TanStack Router | File-based, type-safe micro-frontend routing when required by the app. |
 | Axios | HTTP client accessed only through infrastructure services and `BaseRequest`. |
 | i18n-next backend | Load locale resources through the backend. Presentation accesses them through configuration or an i18n adapter. |
-| Virtualso | Virtualized tables for large datasets. |
+| React Virtuoso | Virtualized tables for large datasets. |
 | Tailwind CSS | Utility styling with a standard base font size of `1rem`. |
 
 ## Usage boundaries
 
+- Prefer established libraries for complex needs. Consider React Hook Form for forms, React Virtuoso for virtualized tables, Zustand for shared client state, Day.js for date handling, and Lodash for complex utilities. Check existing dependencies and use native APIs for simple operations.
+- Import only the required named exports or documented public subpaths. Avoid whole-library namespace or aggregate default imports when a narrower import is available. Use the library's documented entry point when it exposes a single callable API, and import only the plugins you enable.
 - Use pnpm for installation and scripts. Keep one package manager and lockfile per workspace.
 - Share TypeScript, ESLint, Vite, and test configuration through monorepo packages or configuration, with app-specific or package-specific extensions as needed.
 - Keep TanStack Query out of services. Use cases create queries and mutations for presentation.
