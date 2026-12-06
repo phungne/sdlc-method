@@ -1,3 +1,4 @@
 projects/
 output/
 core/
+projects/game-topup/update-vercel-env.sh
