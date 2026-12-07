@@ -1,0 +1,19 @@
+[[rules]]
+id = "bean-group-engineering-knowledge"
+match = ["bmad-agent-dev", "bmad-agent-architect", "bmad-tea"]
+surface = "agent"
+
+[rules.agent]
+persistent_facts = [
+  "For software engineering, architecture, and test work, consult only the relevant shared guidance under ../knowledge/: best practices, conventions, and formatting for the task's technology; Clean Architecture for boundary/design work; and CI/CD deployment guidance for pipeline or release work. Use README.md to locate the current files. Reconcile guidance with the selected project's ADRs, configuration, lockfile, and conventions.",
+]
+
+[[rules]]
+id = "bean-group-implementation-knowledge-gate"
+match = ["bmad-build", "bmad-build-auto"]
+surface = "workflow"
+
+[rules.workflow]
+persistent_facts = [
+  "Read and apply ../knowledge/implementation-knowledge-gate.md. Include the gate and applicable knowledge paths in the implementation plan context.",
+]
