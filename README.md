@@ -4,6 +4,8 @@ These guides apply to Bean Group projects that use the relevant technology. When
 
 Each technology guide includes `bestpractices.md`, `convention.md`, and `formatting.md`. React and TypeScript also include `techstack.md`. Keep shared formatting rules in the corresponding `formatting.md` and load only the files relevant to the technology in use.
 
+Add or revise reusable engineering rules in the existing shared guide that owns the topic. Keep app-specific guidance in the project's `docs/knowledge/` and BMad plans in the configured output folder.
+
 - [Implementation knowledge gate and engineering decisions](implementation-knowledge-gate.md)
 - [Engineering governance setup and Game Topup pilot](engineering-governance.md)
 

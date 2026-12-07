@@ -10,6 +10,30 @@ Use this guide when moving a Node.js application with a static frontend, a datab
 
 References: [Function runtimes](https://vercel.com/docs/functions/runtimes), [Cron usage and pricing](https://vercel.com/docs/cron-jobs/usage-and-pricing), and [Turso integration](https://vercel.com/marketplace/tursocloud/database).
 
+## Add Web Analytics pageview tracking
+
+For Vite and plain React applications, install `@vercel/analytics` in the
+frontend workspace and mount `Analytics` from
+`@vercel/analytics/react` at the client composition root. Set `mode` explicitly
+to `production` for production builds and `development` for local builds.
+The React integration starts pageview tracking once and follows browser history
+push-state navigation.
+
+This setup tracks page visits and requires no custom-event tracking code. Custom
+events, including button-event names and properties, are a separate Pro or
+Enterprise feature; do not add `track()` calls unless the deployed project is on
+a plan that supports custom events and a product event contract has been
+approved.
+
+Enable Web Analytics for the Vercel project, deploy the application, open
+production Analytics, and verify page and route panels receive visits. Remove
+the package and disable Web Analytics in the Vercel dashboard to stop collection.
+
+References: [Using Web Analytics](https://vercel.com/docs/analytics/using-web-analytics),
+[Getting started](https://vercel.com/docs/analytics/quickstart),
+[Advanced package configuration](https://vercel.com/docs/analytics/package),
+and [Custom events](https://vercel.com/docs/analytics/custom-events).
+
 ## Configure production
 
 1. Connect the Git provider and grant the integration access to the intended repository. Import the application root that contains `vercel.json`. For a project that deliberately builds its frontend and API together, verify the preset and root if Vercel detects multiple services.
@@ -35,6 +59,6 @@ Reference: [Vercel deployment collaboration troubleshooting](https://vercel.com/
 
 ## Topwar Atlas example
 
-The application uses Vercel Hobby, Turso, and an hourly GitHub Actions workflow. Its `vercel.json` builds `frontend/dist` and routes API requests to `api/runtime.mjs`. Turso supplies `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN`. The workflow uses OIDC to call `POST /api/jobs/capture`. Verify `/api/session`, then confirm that `/api/topwar-payment-estimates` returns a timestamped snapshot and `/api/history` includes it. The last observed production check confirmed the session endpoint responded after correcting the commit author identity. Capture and history were not verified before deployment work stopped.
+The application uses Vercel Hobby, Turso, and a once-daily GitHub Actions workflow. Its `vercel.json` builds `frontend/dist` and routes API requests to `api/runtime.mjs`. Turso supplies `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN`. The workflow sends an HTTP Basic credential to `POST /api/jobs/capture`; the server also triggers the existing capture logic when the server restarts or the serverless runtime initializes. Verify that `/api/topwar-payment-estimates` returns a timestamped snapshot and `/api/history` includes it.
 
 See the [Topwar Atlas deployment instructions](../../projects/game-topup/README.md#triển-khai-vercel-hobby) for application-specific settings.
