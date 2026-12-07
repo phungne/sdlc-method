@@ -10,7 +10,7 @@
 | Installed modules | **Current** | Core Tools 7.2.0, BMad Method 7.2.0, TEA 4.10.3, Toolsmith 7.2.0; all update states current |
 | Active initiative | **None configured** | `core.active_initiative` did not resolve; only `core.output_folder` resolved |
 | Ticket tree | **Unavailable / not verifiable** | `tickets.py status` returned `no active initiative`; no ticket status should be inferred |
-| Output folder contents | **No BMAD output artifacts found** | No files were listed under `ai-sdlc/output` during discovery |
+| Output folder contents | **No BMAD output artifacts found** | No files were listed under `bmad/output` during discovery |
 | Agent roster | **Registered** | Nine agents, one Product Team group; no roster problems |
 
 ## Project evidence
@@ -50,18 +50,18 @@ flowchart TD
 
 ## Customizations found
 
-- [`_bmad/config.toml`](../../_bmad/config.toml) sets project name, output folder, TEA execution defaults and method topology.
-- [`_bmad/custom/rules.toml`](../../_bmad/custom/rules.toml) adds shared engineering-knowledge guidance for development, architecture and TEA roles.
-- [`_bmad/custom/bmad-state.user.toml`](../../_bmad/custom/bmad-state.user.toml) records that the first-run offer was made.
-- The local [rendered `bmad-build` snapshot](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/manifest.json) captures resolved customization including automatic routing, a pinned Quick review lens, and custom implementation handoff instructions. The rendered workflow and its steps are linked from [workflow-overview.md](workflow-overview.md).
+- [`_bmad/config.toml`](../../bmad/_bmad/config.toml) sets project name, output folder, TEA execution defaults and method topology.
+- [`_bmad/custom/rules.toml`](../../bmad/_bmad/custom/rules.toml) adds shared engineering-knowledge guidance for development, architecture and TEA roles.
+- [`_bmad/custom/bmad-state.user.toml`](../../bmad/_bmad/custom/bmad-state.user.toml) records that the first-run offer was made.
+- The local [rendered `bmad-build` snapshot](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/manifest.json) captures resolved customization including automatic routing, a pinned Quick review lens, and custom implementation handoff instructions. The rendered workflow and its steps are linked from [workflow-overview.md](workflow-overview.md).
 - No changes were made to BMAD-managed files or these customizations.
 
 ## Evidence sources
 
-- BMAD status was read using the installed [setup status command](../../.agents/skills/bmad/scripts/setup.py), [module catalog](../../.agents/skills/bmad/scripts/modules.py), and [roster resolver](../../_bmad/scripts/roster.py).
-- Active initiative and output path were checked through [resolve_config.py](../../_bmad/scripts/resolve_config.py); ticket status was queried using [tickets.py](../../_bmad/method/scripts/tickets.py).
-- Vision: [refinement requirements](../../ai-sdlc/projects/vision/docs/features/project-refinement/requirements.md), [BA verification](../../ai-sdlc/projects/vision/docs/features/project-refinement/ba-verification.md), [review](../../ai-sdlc/projects/vision/docs/features/project-refinement/review.md), [verification](../../ai-sdlc/projects/vision/docs/features/project-refinement/verification.md), [prediction requirements](../../ai-sdlc/projects/vision/docs/features/prediction/requirements.md), [prediction verification](../../ai-sdlc/projects/vision/docs/features/prediction/verification.md), and [backtest result](../../ai-sdlc/projects/vision/docs/features/historical-backtest-v2/result.md).
-- Game Top-up: [project README](../../ai-sdlc/projects/game-topup/README.md).
+- BMAD status was read using the installed [setup status command](../../.agents/skills/bmad/scripts/setup.py), [module catalog](../../.agents/skills/bmad/scripts/modules.py), and [roster resolver](../../bmad/_bmad/scripts/roster.py).
+- Active initiative and output path were checked through [resolve_config.py](../../bmad/_bmad/scripts/resolve_config.py); ticket status was queried using [tickets.py](../../bmad/_bmad/method/scripts/tickets.py).
+- Vision: [refinement requirements](../../projects/vision/docs/features/project-refinement/requirements.md), [BA verification](../../projects/vision/docs/features/project-refinement/ba-verification.md), [review](../../projects/vision/docs/features/project-refinement/review.md), [verification](../../projects/vision/docs/features/project-refinement/verification.md), [prediction requirements](../../projects/vision/docs/features/prediction/requirements.md), [prediction verification](../../projects/vision/docs/features/prediction/verification.md), and [backtest result](../../projects/vision/docs/features/historical-backtest-v2/result.md).
+- Game Top-up: [project README](../../projects/game-topup/README.md).
 - Workspace scope: [AGENTS.md](../../AGENTS.md) and [workspace README](../../README.md).
 
 **Unknown means no authoritative status evidence was found; it does not mean pending, blocked, or failed.**

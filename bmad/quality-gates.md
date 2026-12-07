@@ -42,12 +42,12 @@ flowchart TD
 
 - **Planning checkpoint:** the resolved local `bmad-build` asks the human to resolve open questions and approve the plan before implementation.
 - **Implementation review:** the rendered build workflow stages a diff, runs configured verification, launches the selected review lens, classifies findings, patches or defers, and repeats review when patched.
-- **Ticket dependencies:** the native ticket resolver treats `done` or `in-review` prerequisites as met; dropped prerequisites still block. Ticket and plan status are distinct, and unknown plan statuses can block a ticket. See [tickets.py help](../../_bmad/method/scripts/tickets.py) and [Build review step](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-04-review.md).
+- **Ticket dependencies:** the native ticket resolver treats `done` or `in-review` prerequisites as met; dropped prerequisites still block. Ticket and plan status are distinct, and unknown plan statuses can block a ticket. See [tickets.py help](../../bmad/_bmad/method/scripts/tickets.py) and [Build review step](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-04-review.md).
 - **Risk-based testing:** TEA provides test design, automation, test review, traceability and NFR workflows. The exact test gate depends on the selected workflow and current config.
 
 ## Bean Group policy gates
 
-The local [delivery policy](../../ai-sdlc/core/delivery.md) requires:
+The local [delivery policy](../../bmad/core/delivery.md) requires:
 
 1. **Requirement Gate:** approved scope and acceptance criteria; QA findings and resolutions recorded; unresolved product choices escalated to a human.
 2. **Architecture Gate:** SA1 uses BA and QA artifacts; SA2 independently checks the proposal; blocking findings resolved; architecture, rollback and requirement coverage recorded.
@@ -62,8 +62,8 @@ All diagrams use green for **completed**, blue for **active**, gray for **pendin
 
 ## Sources
 
-- [Local delivery gates](../../ai-sdlc/core/delivery.md)
-- [Rendered build workflow](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/workflow.md), [planning checkpoint](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-02-plan.md), [implementation verification](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-03-implement.md), [review and triage](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-04-review.md), [completion](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-05-present.md)
-- [Ticket tree rules](../../_bmad/method/scripts/tickets.py)
+- [Local delivery gates](../../bmad/core/delivery.md)
+- [Rendered build workflow](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/workflow.md), [planning checkpoint](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-02-plan.md), [implementation verification](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-03-implement.md), [review and triage](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-04-review.md), [completion](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/step-05-present.md)
+- [Ticket tree rules](../../bmad/_bmad/method/scripts/tickets.py)
 - [TEA skill](../../.agents/skills/bmad-tea/SKILL.md)
 

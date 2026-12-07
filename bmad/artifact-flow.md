@@ -1,6 +1,6 @@
 # Artifact flow and traceability
 
-The workspace has a configured BMAD output root at `ai-sdlc/output`. Product-specific durable evidence also lives beside each application. The local delivery policy asks teams to link these artifacts rather than copy requirements into disconnected documents.
+The workspace has a configured BMAD output root at `bmad/output`. Product-specific durable evidence also lives beside each application. The local delivery policy asks teams to link these artifacts rather than copy requirements into disconnected documents.
 
 ```mermaid
 flowchart LR
@@ -58,18 +58,18 @@ flowchart LR
 
 ## Where existing artifacts live
 
-- Default configured root: [`ai-sdlc/output`](../../ai-sdlc/output) (resolved from [_bmad/config.toml](../../_bmad/config.toml)); no initiative or ticket tree was available at snapshot time.
-- Vision feature evidence: [`ai-sdlc/projects/vision/docs/features`](../../ai-sdlc/projects/vision/docs/features).
-- Game Top-up guidance and historical feature evidence: [`ai-sdlc/projects/game-topup`](../../ai-sdlc/projects/game-topup).
+- Default configured root: [`bmad/output`](../../bmad/output) (resolved from [_bmad/config.toml](../../bmad/_bmad/config.toml)); no initiative or ticket tree was available at snapshot time.
+- Vision feature evidence: [`projects/vision/docs/features`](../../projects/vision/docs/features).
+- Game Top-up guidance and historical feature evidence: [`projects/game-topup`](../../projects/game-topup).
 - The workspace says historical records under `docs/history` are evidence and `_migration-hold` is outside the active workflow: [AGENTS.md](../../AGENTS.md).
 
 The table above describes the intended evidence path, not proof that each artifact exists for every project.
 
 ## Sources
 
-- [BMAD configuration](../../_bmad/config.toml)
-- [Delivery and traceability rules](../../ai-sdlc/core/delivery.md)
+- [BMAD configuration](../../bmad/_bmad/config.toml)
+- [Delivery and traceability rules](../../bmad/core/delivery.md)
 - [Workspace scope rules](../../AGENTS.md)
-- [Native ticket-tree rules](../../_bmad/method/scripts/tickets.py)
-- [Rendered build plan and artifact workflow](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/workflow.md)
+- [Native ticket-tree rules](../../bmad/_bmad/method/scripts/tickets.py)
+- [Rendered build plan and artifact workflow](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/workflow.md)
 

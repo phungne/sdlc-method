@@ -45,9 +45,9 @@ Flowcharts use the same palette throughout:
 
 ## Source index
 
-- [Installation and versions](../../_bmad/config.toml), module records under [`.agents/skills/`](../../.agents/skills/), and the [setup status command](../../.agents/skills/bmad/scripts/setup.py).
-- [Registered roster](../../.agents/skills/bmod-method/roster.toml), [TEA roster](../../.agents/skills/bmod-tea/roster.toml), and [roster resolver](../../_bmad/scripts/roster.py).
-- [Local delivery gates](../../ai-sdlc/core/delivery.md), [workspace instructions](../../AGENTS.md), and [custom rules](../../_bmad/custom/rules.toml).
-- [Rendered build workflow](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/workflow.md) and its linked step files.
+- [Installation and versions](../../bmad/_bmad/config.toml), module records under [`.agents/skills/`](../../.agents/skills/), and the [setup status command](../../.agents/skills/bmad/scripts/setup.py).
+- [Registered roster](../../.agents/skills/bmod-method/roster.toml), [TEA roster](../../.agents/skills/bmod-tea/roster.toml), and [roster resolver](../../bmad/_bmad/scripts/roster.py).
+- [Local delivery gates](../../bmad/core/delivery.md), [workspace instructions](../../AGENTS.md), and [custom rules](../../bmad/_bmad/custom/rules.toml).
+- [Rendered build workflow](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/workflow.md) and its linked step files.
 - The [project-status evidence list](project-status.md) identifies project artifact sources.
 

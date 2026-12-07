@@ -88,5 +88,5 @@ The broad family table is descriptive, not a mandatory agent chain. Skills can b
 
 - [Current module records](../../.agents/skills/bmod-core-tools/bmod.toml), [Method](../../.agents/skills/bmod-method/bmod.toml), [TEA](../../.agents/skills/bmod-tea/bmod.toml), [Toolsmith](../../.agents/skills/bmod-toolsmith/bmod.toml)
 - [Method agent group and members](../../.agents/skills/bmod-method/roster.toml), [TEA members](../../.agents/skills/bmod-tea/roster.toml), [Toolsmith member](../../.agents/skills/bmod-toolsmith/roster.toml)
-- [Roster discovery implementation](../../_bmad/scripts/roster.py)
+- [Roster discovery implementation](../../bmad/_bmad/scripts/roster.py)
 

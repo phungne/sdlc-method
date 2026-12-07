@@ -49,7 +49,7 @@ sequenceDiagram
 
 ## Bean Group required delivery sequence
 
-This second sequence is **custom workflow** from [ai-sdlc/core/delivery.md](../../ai-sdlc/core/delivery.md), not a claim that the native skills enforce these handoffs automatically.
+This second sequence is **custom workflow** from [bmad/core/delivery.md](../../bmad/core/delivery.md), not a claim that the native skills enforce these handoffs automatically.
 
 ```mermaid
 sequenceDiagram
@@ -97,6 +97,6 @@ sequenceDiagram
 - [Registered TEA roster](../../.agents/skills/bmod-tea/roster.toml)
 - [Registered Toolsmith roster](../../.agents/skills/bmod-toolsmith/roster.toml)
 - [Agent skill definitions](../../.agents/skills/)
-- [Local delivery gates](../../ai-sdlc/core/delivery.md)
-- [Native build workflow](../../.agents/skills/bmad-build/SKILL.md) and [resolved local build workflow](../../_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/workflow.md)
+- [Local delivery gates](../../bmad/core/delivery.md)
+- [Native build workflow](../../.agents/skills/bmad-build/SKILL.md) and [resolved local build workflow](../../bmad/_bmad/render/bmad-build/0215e37d9799/5888ca81054731ae88da/workflow.md)
 
