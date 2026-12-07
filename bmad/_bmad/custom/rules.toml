@@ -17,3 +17,13 @@ surface = "workflow"
 persistent_facts = [
   "Read and apply ../knowledge/implementation-knowledge-gate.md. Include the gate and applicable knowledge paths in the implementation plan context.",
 ]
+
+[[rules]]
+id = "bean-group-verification-knowledge"
+match = ["bmad-code-review", "bmad-qa-generate-e2e-tests"]
+surface = "workflow"
+
+[rules.workflow]
+persistent_facts = [
+  "From the BMad workspace, use ../knowledge/README.md to find shared guidance for the target project and technology. Read the target project's AGENTS.md, relevant project knowledge, and any applicable plan context. Apply ../knowledge/implementation-knowledge-gate.md when editing application code or verifying its implementation.",
+]
