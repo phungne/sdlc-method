@@ -11,7 +11,7 @@ Add or revise reusable engineering rules in the existing shared guide that owns 
 
 ## Technologies
 
-- [Node.js](nodejs/): [best practices](nodejs/bestpractices.md), [conventions](nodejs/convention.md), [formatting](nodejs/formatting.md)
+- [Node.js](nodejs/): [best practices](nodejs/bestpractices.md), [conventions](nodejs/convention.md), [application patterns](nodejs/application-patterns.md), [formatting](nodejs/formatting.md)
 - [React and TypeScript](react-typescript/README.md): [tech stack](react-typescript/techstack.md), [best practices](react-typescript/bestpractices.md), [conventions](react-typescript/convention.md), [formatting](react-typescript/formatting.md)
 - [React and TypeScript frontend conventions gate](react-typescript/frontend-conventions-gate.md)
 - [React and TypeScript frontend migration gate](react-typescript/frontend-migration-gate.md)
