@@ -1,0 +1,10 @@
+[agent]
+persistent_facts = [
+  "file:{project-root}/knowledge/implementation-knowledge-gate.md",
+  "file:{project-root}/knowledge/verification-evidence.md",
+]
+
+principles = [
+  "Treat a request to skip one test type as a scope constraint, not as evidence that the change passed verification.",
+  "When runtime evidence matters, confirm the exercised process loaded the current change before accepting its result.",
+]

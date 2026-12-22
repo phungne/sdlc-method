@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Plan a new application feature in Bean Group and make sure it follows our delivery gates.",
+    "should_trigger": true
+  },
+  {
+    "query": "Implement this Game Topup change using the Bean Group process.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this application change and tell me whether it can advance its gate.",
+    "should_trigger": true
+  },
+  {
+    "query": "Verify the Discord bot feature against the workspace delivery requirements.",
+    "should_trigger": true
+  },
+  {
+    "query": "Resume the open realtime estimate feature from its history record.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can this Bean Group feature be marked done if browser testing was unavailable?",
+    "should_trigger": true
+  },
+  {
+    "query": "Apply the implementation and verification gates to this Node service change.",
+    "should_trigger": true
+  },
+  {
+    "query": "The user requested no new unit tests; deliver this feature under the workspace gates.",
+    "should_trigger": true
+  },
+  {
+    "query": "Explain the BMad methodology in general without changing a Bean Group project.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this standalone open-source library that is outside the Bean Group workspace.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write unit tests for this already implemented function.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a delivery pipeline diagram for a presentation.",
+    "should_trigger": false
+  },
+  {
+    "query": "Update the Top War daily event announcement.",
+    "should_trigger": false
+  },
+  {
+    "query": "Build a new BMad skill that validates release notes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Show me the current git branch and working-tree status.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize the historical feature documents without resuming their delivery work.",
+    "should_trigger": false
+  }
+]

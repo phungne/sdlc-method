@@ -7,6 +7,7 @@ Each technology guide includes `bestpractices.md`, `convention.md`, and `formatt
 Add or revise reusable engineering rules in the existing shared guide that owns the topic. Keep app-specific guidance in the project's `docs/knowledge/` and BMad plans in the configured output folder.
 
 - [Implementation knowledge gate and engineering decisions](implementation-knowledge-gate.md)
+- [Verification evidence and waivers](verification-evidence.md)
 - [Engineering governance setup and Game Topup pilot](engineering-governance.md)
 
 ## Technologies
