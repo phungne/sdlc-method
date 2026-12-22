@@ -45,6 +45,12 @@ Login/
 
 - Keep route files as wiring only. A route file imports its page component,
   declares `createFileRoute`, and does not define an extra page/component.
+- Define every application route path in an exported `ROUTE_PATHS` constant.
+  Reuse its members for links, navigation, redirects, guards, pathname
+  comparisons, and route-based tests. Do not repeat route path string literals
+  in application logic. Framework-required route registration literals and
+  generator-owned route output are narrow exceptions; registration literals
+  must match `ROUTE_PATHS` and generated output must remain generator-controlled.
 - Hook folders live under `presentation/hooks/UseHook`. The behavior filename
   and exported hook share the same lower-camel symbol (`useHook.ts`), and the
   paired type file uses the same stem (`useHook.types.ts`). Keep constants,

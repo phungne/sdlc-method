@@ -1,0 +1,13 @@
+[[rules]]
+id = "clean-code-tasks"
+match = "bmad-*"
+
+[rules.agent]
+persistent_facts = [
+  "For every TODO/task, plan, implementation, review, and verification: name stable business values with constants, enums, or domain types when closed values need validation or exhaustive handling; keep one-off literals local; avoid duplicated literals and responsibilities; place reusable business or domain logic in the established domain/core or domain/utils layer instead of UI, infrastructure, or component code.",
+]
+
+[rules.workflow]
+persistent_facts = [
+  "For every TODO/task, plan, implementation, review, and verification: name stable business values with constants, enums, or domain types when closed values need validation or exhaustive handling; keep one-off literals local; avoid duplicated literals and responsibilities; place reusable business or domain logic in the established domain/core or domain/utils layer instead of UI, infrastructure, or component code.",
+]
